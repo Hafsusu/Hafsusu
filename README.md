@@ -22,7 +22,7 @@
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="30" height="30"/>
   </a>
   &nbsp;&nbsp;
-  <a href="https://t.me/Haf_su" target="_blank">
+  <a href="https://t.me/Hab_su" target="_blank">
     <img src="https://www.iconsdb.com/icons/preview/caribbean-blue/telegram-xxl.png" alt="Telegram" width="30" height="30"/>
   </a>
 </p>
